@@ -3,40 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Как считать экономию от автоматизации первичных обращений — ELTV.RU</title>
-  <meta name="description" content="Методика оценки окупаемости автоматизации входящей и исходящей линии в малом и среднем бизнесе.">
+  <title>Калькулятор потерь на пропущенных звонках и ROI автоматизации — ELTV.RU</title>
+  <meta name="description" content="Онлайн-калькулятор: посчитайте, сколько выручки теряет бизнес на пропущенных обращениях и какой эффект даёт автоматизация линии.">
+  <meta property="og:title" content="Калькулятор потерь на пропущенных звонках и ROI автоматизации — ELTV.RU">
+  <meta property="og:description" content="Онлайн-калькулятор: посчитайте, сколько выручки теряет бизнес на пропущенных обращениях и какой эффект даёт автоматизация линии.">
+  <meta property="og:url" content="https://eltv.ru/news/roi-avtomatizacii.html">
   <link rel="canonical" href="https://eltv.ru/news/roi-avtomatizacii.html">
   <link rel="stylesheet" href="/digest.css">
 </head>
 <body>
-<div class="topbar"><div class="container">Информационный дайджест о телекоме, облачной связи и клиентских линиях</div></div>
+<div class="topbar"><div class="container topbar-in"><span>ELTV.RU · Аналитика телекома, облачных АТС и клиентских линий</span><span>Обновление: декабрь 2026</span></div></div>
 <header class="masthead">
   <div class="container masthead-inner">
-    <a class="logo" href="/">ELTV.RU<small>Телеком-дайджест</small></a>
-    <nav class="menu">
-      <a href="/">Лента</a>
-      <a href="/company/">О рынке связи</a>
-      <a href="/news/oblachnaya-telefoniya-2026.html">Облачная телефония</a>
-      <a href="/news/ii-obzvon-i-zapis.html">Контакт-центры</a>
-      <a href="/info.html">Контакты</a>
-    </nav>
+    <a class="logo" href="/"><strong>ELTV.RU</strong><small>Телеком-дайджест</small></a>
+    <nav class="menu"><a href="/">Главная</a>
+<a href="/company/">О рынке связи</a>
+<a href="/news/oblachnaya-telefoniya-2026.html">Облачные АТС</a>
+<a href="/news/ii-obzvon-i-zapis.html">Исходящая линия</a>
+<a href="/news/roi-avtomatizacii.html" class="active">Калькулятор ROI</a>
+<a href="/info.html">Контакты</a></nav>
   </div>
 </header>
 <main class="container">
-<article class="story">
-  <span class="kicker">Экономика</span>
-  <h1>Расчёт окупаемости автоматизации контакт-центра</h1>
-  <p>Чтобы объективно оценить внедрение автоматической обработки звонков и чатов, достаточно трёх цифр из вашей текущей аналитики:</p>
-  <ol>
-    <li>Доля пропущенных звонков в нерабочее время и часы пик;</li>
-    <li>Средняя конверсия из обращения в запись и средний чек;</li>
-    <li>Количество часов в месяц, которое администраторы тратят на типовые напоминания и ответы о ценах.</li>
-  </ol>
-  <p>Даже возврат трети ранее потерянных обращений часто окупает затраты на связь и автоматизацию в первые месяцы работы.</p>
-</article>
+<div class="story-wrap"><article class="story">
+  <span class="kicker">Интерактивный расчёт</span>
+  <h1>Сколько бизнес теряет на пропущенных звонках</h1>
+  <p>Введите ориентировочные цифры за месяц — калькулятор сразу покажет потенциальную упущенную выручку и эффект возврата хотя бы половины потерянных обращений.</p>
+  <div class="calc">
+    <div class="calc-grid">
+      <div><label for="c-calls">Входящих звонков в месяц</label><input id="c-calls" type="number" value="600" min="10"></div>
+      <div><label for="c-miss">Доля пропущенных (%)</label><input id="c-miss" type="number" value="18" min="1" max="100"></div>
+      <div><label for="c-conv">Конверсия в запись (%)</label><input id="c-conv" type="number" value="35" min="1" max="100"></div>
+      <div><label for="c-check">Средний чек (₽)</label><input id="c-check" type="number" value="4500" min="100"></div>
+    </div>
+    <div class="calc-res">
+      <div><div style="font-size:0.82rem;color:#d6d3d1">Потенциальные потери в месяц</div><strong id="c-lost">170 100 ₽</strong></div>
+      <div><div style="font-size:0.82rem;color:#d6d3d1">Если вернуть 50% обращений</div><strong id="c-save" style="color:#86efac">+85 050 ₽</strong></div>
+    </div>
+  </div>
+  <p style="font-size:0.9rem;color:var(--muted)">Расчёт носит ориентировочный характер и помогает оценить приоритет работы со скоростью ответа и резервной линией.</p>
+</article><aside class="side-card"><strong>Что влияет на результат</strong><p>Даже автоматический перезвон в течение 2 минут возвращает заметную часть клиентов, которые не дозвонились с первого раза.</p></aside></div>
 </main>
 <footer class="site-footer">
-  <div class="container">© 2026 eltv.ru — аналитические заметки и обзоры рынка связи · Связь: press@eltv.ru</div>
+  <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
+    <span>© 2026 eltv.ru — независимый дайджест о рынке связи и контакт-центрах</span>
+    <span>Редакция: press@eltv.ru</span>
+  </div>
 </footer>
+<script>function upd(){const calls=+document.getElementById('c-calls').value||0,miss=(+document.getElementById('c-miss').value||0)/100,conv=(+document.getElementById('c-conv').value||0)/100,chk=+document.getElementById('c-check').value||0;const lost=Math.round(calls*miss*conv*chk);const fmt=n=>n.toLocaleString('ru-RU')+' ₽';document.getElementById('c-lost').textContent=fmt(lost);document.getElementById('c-save').textContent='+'+fmt(Math.round(lost*0.5));}['c-calls','c-miss','c-conv','c-check'].forEach(id=>document.getElementById(id).addEventListener('input',upd));upd();</script>
 </body>
 </html>
