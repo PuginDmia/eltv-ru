@@ -1,0 +1,36 @@
+:root {
+  --bg: #ffffff;
+  --panel: #f5f5f4;
+  --ink: #1c1917;
+  --muted: #57534e;
+  --accent: #b45309;
+  --accent-bg: #fef3c7;
+  --line: #e7e5e4;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Helvetica Neue", Arial, sans-serif; line-height: 1.65; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.container { max-width: 1020px; margin: 0 auto; padding: 0 20px; }
+.topbar { background: #1c1917; color: #e7e5e4; font-size: 0.82rem; padding: 6px 0; }
+.masthead { border-bottom: 3px solid var(--ink); padding: 20px 0 14px; }
+.masthead-inner { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+.logo { font-size: 1.7rem; font-weight: 900; letter-spacing: 0.04em; color: var(--ink); text-transform: uppercase; }
+.logo small { font-size: 0.72rem; font-weight: 600; color: var(--accent); display: block; letter-spacing: 0.08em; }
+.menu { display: flex; gap: 20px; flex-wrap: wrap; font-size: 0.92rem; font-weight: 600; }
+.menu a { color: var(--ink); }
+.menu a:hover { color: var(--accent); }
+.headline { padding: 30px 0 18px; border-bottom: 1px solid var(--line); }
+.kicker { display: inline-block; background: var(--accent-bg); color: var(--accent); font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 3px 8px; margin-bottom: 10px; }
+h1 { font-size: clamp(1.75rem, 3.6vw, 2.35rem); line-height: 1.2; margin: 0 0 12px; }
+h2 { font-size: 1.35rem; margin: 28px 0 10px; border-left: 4px solid var(--accent); padding-left: 10px; }
+.deck { color: var(--muted); font-size: 1.05rem; margin: 0; max-width: 760px; }
+.news-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin: 26px 0 44px; }
+.news-item { border-top: 2px solid var(--ink); padding-top: 12px; background: var(--bg); }
+.news-item .date { color: var(--muted); font-size: 0.8rem; margin-bottom: 6px; }
+.news-item h3 { margin: 0 0 8px; font-size: 1.12rem; line-height: 1.35; }
+.news-item p { margin: 0 0 10px; color: var(--muted); font-size: 0.94rem; }
+.story { max-width: 780px; padding: 24px 0 44px; }
+.story p, .story li { font-size: 1.02rem; }
+.note-box { background: var(--panel); border: 1px solid var(--line); padding: 16px 20px; margin: 22px 0; }
+.site-footer { border-top: 1px solid var(--line); background: var(--panel); padding: 24px 0; font-size: 0.88rem; color: var(--muted); }
